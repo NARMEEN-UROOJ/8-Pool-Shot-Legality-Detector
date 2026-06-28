@@ -4,6 +4,21 @@ A computer vision pipeline that watches a video of an 8-ball pool shot and
 determines whether the cue ball made **legal contact** with another ball,
 or whether the shot was a **foul** (no contact at all).
 
+## vedio demo
+
+
+https://github.com/user-attachments/assets/b1738897-f850-41a4-b8d0-01fa01c89aa9
+
+
+https://github.com/user-attachments/assets/63fddf98-cf7d-48dd-9aec-6e5a5bc58ba0
+
+
+
+https://github.com/user-attachments/assets/4d91e092-781b-428a-ae28-c476dd5dd0f3
+
+
+
+
 ## Pipeline
 Video --> Ball Detection (YOLOv8s) --> Tracking (ByteTrack)
 
